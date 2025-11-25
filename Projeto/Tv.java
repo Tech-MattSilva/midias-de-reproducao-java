@@ -1,45 +1,36 @@
-public class Tv extends Device implements IScreenAdjustable, IAdjustableVolume{   
+public class Tv extends Device implements IScreenAdjustable, IAdjustableVolume {
 
     public Tv(String brand, String model){
-        super(brand,model);
+        super(brand, model);
     }
 
     @Override
     public void turnOn(){
-        System.out.println("Ligando a TV: " +super.getBrand() + super.getModel());
+        System.out.println("Ligando o TV: " + getBrand() + " " + getModel());
     }
 
     @Override
     public void turnOff(){
-        System.out.println("Desligando a TV: " +super.getBrand() + super.getModel());
-    }
-
-    @Override
-    public void playMedia(IMedia media){
-        System.out.println("Reproduzindo " + media.getName());
+        System.out.println("Desligando o TV: " + getBrand() + " " + getModel());
     }
 
     @Override
     public void adjustBrightness(int value){
-        int brightnessValue = value;
-        System.out.println("Brilho ajustado para " +brightnessValue);
+        System.out.println("Ajustando o brilho da TV para " + value);
     }
 
     @Override
     public void adjustContrast(int value){
-        int contrastValue = value;
-        System.out.println("Contraste ajustado para " +contrastValue);
+        System.out.println("Ajustando o contraste da TV para " + value);
     }
 
     @Override
     public void increaseVolume(int value){
-        int increaseValue = value;
-        System.out.println("Volume aumentado para " +increaseValue);
+        System.out.println("Aumentando o volume da TV em " + value);
     }
 
     @Override
     public void decreaseVolume(int value){
-        int decreaseValue = value;
-        System.out.println("Volume reduzido para " +decreaseValue);
+        System.out.println("Diminuindo o volume da TV em " + value);
     }
 }

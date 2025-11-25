@@ -1,4 +1,5 @@
 public abstract class Device {
+    
     private String brand;
     private String model;
 
@@ -9,20 +10,18 @@ public abstract class Device {
 
     public abstract void turnOn();
     public abstract void turnOff();
-    public abstract void playMedia(IMedia media);
 
-    public String getBrand() {
+    public void playMedia(IMedia media){
+        System.out.println("Reproduzindo mídia no dispositivo: " + brand + " " + model);
+        media.play();
+    }
+
+    public String getBrand(){
         return brand;
     }
-    public void setBrand(String brand) {
-        this.brand = brand;
-    }
-    public String getModel() {
+
+    public String getModel(){
         return model;
     }
-    public void setModel(String model) {
-        this.model = model;
-    }
-
-    
 }
+
